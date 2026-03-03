@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rock paper scissor</title>
+</head>
+<body>
+   <button onclick="
+   playGmae('rock')
+    ">rock</button>
+
+
+   <button onclick="
+     playGmae('papers');
+    ">paper</button>
+
+   <button onclick="
+   playGmae('scissors')
+   ">scissor</button>
+</body>
+
+
+<script>
+    function playGmae(playerMove){
+    const  Computermove = pickComputermove();
+
+            
+        let result='';
+
+        if(playerMove === 'scissors' ){
+        if( computerMove === 'rock'){
+            result ='loose';
+            }else if(computerMove === 'paper') {
+                result='win';
+            }else if (computerMove === 'scissor'){
+                result='tie';
+            }
+           }else if(playerMove === 'paper'){
+                        
+            if( computerMove === 'rock'){
+            result ='win ';
+            }else if(computerMove === 'paper') {
+                result='tie';
+            }else if (computerMove === 'scissor'){
+                result='you loose';
+            }
+            }else if(playerMove === 'rock'){
+                if( computerMove === 'rock'){
+                result ='tie';
+                }else if(computerMove === 'paper') {
+                    result='you loose';
+                }else if (computerMove === 'scissor'){
+                    result='you win';
+                }
+            }
+            
+             alert(`you picked ${playerMove}.computer picked ${computerMove}. ${result}`); 
+            
+        }
+
+        let computerMove = '';
+       
+
+   function pickComputermove(){
+    let randomNumber = Math.random()
+ 
+    if (randomNumber>=0 && randomNumber < 1/3) {
+        computerMove =  'rock';
+    }else if(randomNumber>=1/3 && randomNumber<=2/3){
+         computerMove = 'paper';
+    }else if(randomNumber>=2/3 && randomNumber<=1){
+         computerMove = 'scissor';
+    }
+
+ return 5 ;
+
+   }
+</script>
+</html>

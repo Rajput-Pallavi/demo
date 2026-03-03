@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <p id="demo">JavaScript can change HTML content.</p>
+<button
+ onclick='document.getElementById("demo").style.display="none"'>
+ subscribe me 
+
+</button>
+<button  onclick="document.getElementById('blub').src='blue light.webp'">
+    blue on light 
+</button>
+<img id="blub" width="100px" height="100px">
+<button  onclick="document.getElementById('blub').src='red light.webp'"> 
+red on light 
+</button>
+</body>
+<p id="demo1"></p>
+<script>
+   
+    document.getElementById("demo1").innerHTML="my java"
+
+
+function myFunction(){
+    document.getElementById("demo2").innerHTML="para"
+}
+</script>
+<button onclick="myFunction()">
+helo
+</button>
+<p id="demo2"></p>
+
+<script>
+    document.write(5+6);
+    document.write('5+6');
+   // alert(5+6);
+</script>
+
+<p id="demo5"></p>
+
+<script>
+document.getElementById("demo5").innerHTML = 10.50;
+</script>
+<p id="demo6"></p>
+<script>
+    let x= 5;
+    let y=10;
+    let sum =x*y+(y*x);
+
+    document.getElementById("demo6").innerHTML="the sum is "+sum;
+</script>
+
+
+<p id="dem"></p>
+<script>
+    const pi = 3.14;
+    let person = "pal";
+    document.getElementById("dem").innerHTML=pi + person
+    </script>
+
+
+<!--if condtions -->
+
+<script>
+    let marks  = 90;
+
+    if (marks>88){
+        //alert('good marks ')
+    }else if (marks>79){
+       // alert('average marks ')
+    }else if(marks>35){
+       // alert('noo')
+    }else{
+        //alert('fail')
+    }
+</script>
+
+<!--nested conditation -->
+<script>
+    let age = 50 ;
+    let id = true;
+
+    if(age>=18){
+        if(id=true){
+            document.write('you can enter')
+         }else{
+            document.write('no entery  enter ')
+         }
+    }else{
+        document.write('not allowed  ')
+    }
+
+</script>
+</html>
